@@ -5,3 +5,17 @@ __pycache__/
 .venv/
 # Non-redistributable foundational texts (copyrighted sources kept local, never published):
 sources/**/_private/
+
+# Virtual environments
+.venv*/
+venv/
+
+# Python artifacts
+
+*.egg-info/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
